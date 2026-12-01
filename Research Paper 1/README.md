@@ -10,11 +10,11 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
 
 ## Theoretical Mathematics
 
-- `R10.6_theory.md`: theorem statements and proofs (A, A′, B, B′, S, E, R, P, Q, G; Conjecture C).
-- `R10.6_adversarial_review.md`:
-  - the independent review of those proofs and the literature;
-  - corrections to claims, kept separate from the original proofs;
-  - test results and publication readiness.
+- `R10.6_theory.md`: the theorems and their proofs, with notation, test results, literature and open questions.
+  - Results: Theorems A, A′, B, S; Corollary B′; Lemmas E, R, V, P; Propositions G, Q; Conjecture C (refuted for the constant 2).
+  - Appendix: proofs that the algorithms behind the data are exact.
+  - Math is written in LaTeX and renders on GitHub.
+- `R10.6_adversarial_review.md`: the record of the review of those proofs: what was checked, the corrections (all now made in `R10.6_theory.md`) and the test runs.
 
 ## Computational Values
 

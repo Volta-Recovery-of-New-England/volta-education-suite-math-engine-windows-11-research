@@ -1,6 +1,6 @@
 # Limitations
 
-DRAFT for the author's approval. Details and evidence are in `Theoretical Mathematics/R10.6_adversarial_review.md`.
+DRAFT for the author's approval. The theorems and proofs are in `Theoretical Mathematics/R10.6_theory.md`; the review record is in `Theoretical Mathematics/R10.6_adversarial_review.md`.
 
 ## AI involvement and verification status
 
@@ -24,7 +24,7 @@ DRAFT for the author's approval. Details and evidence are in `Theoretical Mathem
 
 ## Corrected claims
 
-These corrections are listed in §1 of the adversarial review. `R10.6_theory.md` is kept as originally written.
+These corrections were found by the adversarial review (its §1) and are now made in `R10.6_theory.md`.
 
 - **Upper bounds for M already exist.** Pasten's Siegel-lemma bound, recalled by Laniewski–Müller, gives M ≤ ω(abc)·c·log c/(2 log 2). Theorems A, A′ and B are not the first upper bounds. They are lattice-geometric bounds of a different kind.
 - **Lemma P.** It needs its stated hypothesis: the P-coordinate is not identically 0 on Λ₀. It shows only that the bound in Corollary B′ is at least L* + P/2. That this bound is loose is an observation on data.
