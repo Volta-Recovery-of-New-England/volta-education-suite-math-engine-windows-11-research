@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- R10.6 theory checks (dual face, vertex criterion, exact recomputation of M). Separate project so building it never
+       touches the Ves.Precode.Frontier binaries that long-running solver jobs are executing. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>VoltaMathEngine.NumberTheory.Research.Theory</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ves.Precode.NumberTheory\Ves.Precode.NumberTheory.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>VoltaMathEngine.NumberTheory.Research.Frontier</RootNamespace>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ves.Precode.NumberTheory\Ves.Precode.NumberTheory.csproj" />
+  </ItemGroup>
+</Project>

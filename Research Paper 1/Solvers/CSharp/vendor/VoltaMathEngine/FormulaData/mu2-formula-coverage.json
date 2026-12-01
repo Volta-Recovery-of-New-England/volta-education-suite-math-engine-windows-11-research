@@ -1,0 +1,464 @@
+{
+  "ManifestVersion": 1,
+  "Categories": [
+    {
+      "Id": "algebra.exponents",
+      "FormulaIds": [
+        "algebra.exponent-product",
+        "algebra.exponent-quotient"
+      ]
+    },
+    {
+      "Id": "algebra.identities",
+      "FormulaIds": [
+        "algebra.difference-of-squares"
+      ]
+    },
+    {
+      "Id": "algebra.linear",
+      "FormulaIds": [
+        "algebra.slope",
+        "algebra.point-slope",
+        "algebra.slope-intercept"
+      ]
+    },
+    {
+      "Id": "algebra.quadratic",
+      "FormulaIds": [
+        "algebra.quadratic.standard",
+        "algebra.quadratic.discriminant",
+        "algebra.quadratic.root-plus",
+        "algebra.quadratic.root-minus"
+      ]
+    },
+    {
+      "Id": "calculus.differential",
+      "FormulaIds": [
+        "calculus.derivative.first",
+        "calculus.integral.definite"
+      ]
+    },
+    {
+      "Id": "finance.time-value",
+      "FormulaIds": [
+        "finance.simple-interest",
+        "finance.simple-future-value",
+        "finance.compound-future-value",
+        "finance.continuous-future-value",
+        "finance.present-value",
+        "finance.loan-payment",
+        "finance.return-on-investment"
+      ]
+    },
+    {
+      "Id": "geometry.planar",
+      "FormulaIds": [
+        "geometry.circle.area",
+        "geometry.circle.circumference",
+        "geometry.rectangle.area",
+        "geometry.rectangle.perimeter",
+        "geometry.triangle.area",
+        "geometry.pythagorean-theorem"
+      ]
+    },
+    {
+      "Id": "geometry.solid",
+      "FormulaIds": [
+        "geometry.sphere.volume",
+        "geometry.cylinder.volume",
+        "geometry.cone.volume"
+      ]
+    },
+    {
+      "Id": "probability.events",
+      "FormulaIds": [
+        "probability.event"
+      ]
+    },
+    {
+      "Id": "statistics.descriptive",
+      "FormulaIds": [
+        "statistics.mean-three-values",
+        "statistics.range-three-values",
+        "statistics.population-variance-three-values",
+        "statistics.sample-variance-three-values",
+        "statistics.z-score",
+        "statistics.standard-deviation",
+        "statistics.standard-error",
+        "statistics.interquartile-range"
+      ]
+    }
+  ],
+  "Entries": [
+    {
+      "FormulaId": "algebra.slope",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.linear"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.point-slope",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.linear"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.slope-intercept",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.linear"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.quadratic.standard",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.quadratic"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.quadratic.discriminant",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.quadratic"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.quadratic.root-plus",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.quadratic"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.quadratic.root-minus",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.quadratic"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.difference-of-squares",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.identities"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.exponent-product",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.exponents"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "algebra.exponent-quotient",
+      "Status": "Executable",
+      "CategoryIds": [
+        "algebra.exponents"
+      ],
+      "ProviderId": "calculator-cas",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.circle.area",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.circle.circumference",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.rectangle.area",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.rectangle.perimeter",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.triangle.area",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.pythagorean-theorem",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.planar"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.sphere.volume",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.solid"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.cylinder.volume",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.solid"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "geometry.cone.volume",
+      "Status": "Executable",
+      "CategoryIds": [
+        "geometry.solid"
+      ],
+      "ProviderId": "geometry-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.mean-three-values",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.range-three-values",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.population-variance-three-values",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.sample-variance-three-values",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.z-score",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.standard-deviation",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.standard-error",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "statistics.interquartile-range",
+      "Status": "Executable",
+      "CategoryIds": [
+        "statistics.descriptive"
+      ],
+      "ProviderId": "statistics-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.simple-interest",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.simple-future-value",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.compound-future-value",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.continuous-future-value",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.present-value",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.loan-payment",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "finance.return-on-investment",
+      "Status": "Executable",
+      "CategoryIds": [
+        "finance.time-value"
+      ],
+      "ProviderId": "finance-workflow",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "calculus.derivative.first",
+      "Status": "ProviderGated",
+      "CategoryIds": [
+        "calculus.differential"
+      ],
+      "ProviderId": "differential-calculus",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "calculus.integral.definite",
+      "Status": "ProviderGated",
+      "CategoryIds": [
+        "calculus.differential"
+      ],
+      "ProviderId": "differential-calculus",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    },
+    {
+      "FormulaId": "probability.event",
+      "Status": "ProviderGated",
+      "CategoryIds": [
+        "probability.events"
+      ],
+      "ProviderId": "probability-engine",
+      "AvailabilityNote": null,
+      "SourceCitation": null
+    }
+  ]
+}

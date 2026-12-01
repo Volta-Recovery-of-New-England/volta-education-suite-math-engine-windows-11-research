@@ -1,0 +1,14 @@
+Copyright (c) 2026 Nicholas Volta. All rights reserved.
+
+This source code is the proprietary property of Nicholas Inc.
+No part of this repository may be copied, modified, distributed,
+or used without express written permission from the copyright holder.
+
+Permission is granted to approved agencies to use this software internally,
+free of charge and without seat limits, provided that:
+
+1. The software is not redistributed to any third party without written consent.
+2. The software is not modified, forked, or incorporated into other systems.
+3. All usage remains internal to the approved agency.
+
+Any use outside these terms requires explicit written permission.

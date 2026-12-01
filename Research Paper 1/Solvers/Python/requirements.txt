@@ -1,0 +1,5 @@
+python-flint
+numpy
+scipy
+sympy
+openpyxl

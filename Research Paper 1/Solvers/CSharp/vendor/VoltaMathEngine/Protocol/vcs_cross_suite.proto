@@ -1,0 +1,59 @@
+// VENDORED COPY - DO NOT EDIT HERE.
+// Source of truth: NicholasVolta213/volta-calculator-suite-debian
+//   protocol/vcs_cross_suite.proto @ add42612b3e75f915c2959a114d259d7eafdeb0f
+// Re-sync with scripts/sync-proto.ps1. Client stubs only (GrpcServices="Client").
+
+syntax = "proto3";
+
+package vcs.protocol.v1;
+
+// Canonical source for generated cross-suite bindings. Field numbers are stable.
+message Envelope {
+  string protocol_version = 1;
+  string message_id = 2;
+  string device_id = 3;
+  uint64 revision = 4;
+  bytes content_hash = 5;
+  string capability_id = 6;
+  bytes payload = 7;
+  string policy_context = 8;
+}
+message DeviceIdentity { string device_id = 1; string model = 2; string software_version = 3; string label = 4; string trust_state = 5; }
+message Artifact { string artifact_id = 1; uint64 revision = 2; string artifact_type = 3; bytes content_hash = 4; string completeness = 5; string provider_id = 6; string provenance = 7; }
+enum JobState { JOB_STATE_UNSPECIFIED = 0; JOB_STATE_QUEUED = 1; JOB_STATE_RUNNING = 2; JOB_STATE_COMPLETED = 3; JOB_STATE_FAILED = 4; }
+message Job { string job_id = 1; string operation_id = 2; string state = 3; uint64 source_revision = 4; string policy_context = 5; JobState typed_state = 6; }
+message Capability { string capability_id = 1; string version = 2; string provider_id = 3; repeated string operations = 4; map<string, uint64> resource_limits = 5; repeated string artifact_types = 6; }
+message Progress { string job_id = 1; uint32 completed_units = 2; uint32 total_units = 3; string phase = 4; }
+message StructuredFailure { string code = 1; string category = 2; string detail = 3; bool retryable = 4; string policy_decision_id = 5; }
+message PolicyContext { uint32 version = 1; repeated string data_classes = 2; string authorization_id = 3; bool remote_ai_allowed = 4; bool assessment_mode = 5; }
+message Session { string session_id = 1; string local_device_id = 2; string peer_device_id = 3; string protocol_version = 4; uint64 expires_at_unix_ms = 5; string certificate_fingerprint = 6; string state = 7; }
+
+service Test {
+  rpc Ping(Envelope) returns (Envelope);
+  rpc Solve(Envelope) returns (Envelope);
+}
+
+// --- Cross-suite session and capability service (additive; see docs/cross-suite-integration.md) ---
+// Canonical owner: volta-calculator-suite-debian. Engine repos vendor a synchronized copy.
+
+message ProtocolVersion { uint32 major = 1; uint32 minor = 2; }
+
+message HelloRequest { ProtocolVersion protocol_version = 1; DeviceIdentity device = 2; repeated Capability offered_capabilities = 3; repeated string required_capabilities = 4; }
+message HelloResponse { ProtocolVersion protocol_version = 1; DeviceIdentity host = 2; repeated Capability granted_capabilities = 3; bool compatible = 4; StructuredFailure failure = 5; }
+
+message PairRequest { DeviceIdentity device = 1; string pairing_key = 2; bool explicit_consent = 3; ProtocolVersion protocol_version = 4; }
+message PairResponse { Session session = 1; string credential_reference = 2; StructuredFailure failure = 3; }
+message ReconnectRequest { DeviceIdentity device = 1; string credential_reference = 2; ProtocolVersion protocol_version = 3; }
+
+message CapabilityList { repeated Capability capabilities = 1; }
+
+message InvokeRequest { string session_id = 1; string capability_id = 2; string operation = 3; bytes payload = 4; PolicyContext policy_context = 5; uint64 request_revision = 6; }
+message InvokeResponse { string capability_id = 1; bytes payload = 2; StructuredFailure failure = 3; uint64 result_revision = 4; }
+
+service CrossSuite {
+  rpc Hello(HelloRequest) returns (HelloResponse);
+  rpc Pair(PairRequest) returns (PairResponse);
+  rpc Reconnect(ReconnectRequest) returns (PairResponse);
+  rpc ListCapabilities(Envelope) returns (CapabilityList);
+  rpc Invoke(InvokeRequest) returns (InvokeResponse);
+}

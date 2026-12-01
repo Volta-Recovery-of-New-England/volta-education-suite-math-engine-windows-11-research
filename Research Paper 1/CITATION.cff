@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Research Paper 1: certified minimal norms of Pasten arithmetic derivations of abc triples (computational values and solvers)"
+type: dataset
+authors:
+  - family-names: Volta
+    given-names: Nicholas
+repository-code: "https://github.com/Volta-Recovery-of-New-England/volta-education-suite-math-engine-windows-11-research"
+license: Apache-2.0
+keywords:
+  - abc conjecture
+  - arithmetic derivative
+  - Pasten derivations
+  - geometry of numbers
+  - successive minima
+  - computational number theory
+references:
+  - type: article
+    title: "Arithmetic derivatives through geometry of numbers"
+    authors:
+      - family-names: Pasten
+        given-names: Hector
+    journal: "Canadian Mathematical Bulletin"
+    volume: 65
+    issue: 4
+    start: 906
+    end: 923
+    year: 2022
+    doi: "10.4153/S0008439521000990"
+  - type: article
+    title: "Pasten's arithmetic derivatives and the decomposition into gains"
+    authors:
+      - family-names: Laniewski
+        given-names: R.
+      - family-names: Müller
+        given-names: K.
+    year: 2026
+    url: "https://arxiv.org/abs/2610.26490"

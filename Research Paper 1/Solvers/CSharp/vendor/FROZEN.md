@@ -1,0 +1,8 @@
+# Frozen copy of the V2027 engine
+
+`VoltaMathEngine/` is a verbatim copy of `volta-education-suite-math-engine-windows11/src/VoltaMathEngine` at commit
+`220ad011c023d38460a125a921774d8fdc464e7d` (2026-11-26). It was frozen on 2026-11-28 at Nicholas's request, so precode
+no longer tracks the live engine checkout. The copy excludes bin/ and obj/. `Directory.Build.props`, `Directory.Packages.props`,
+`global.json`, `.editorconfig` and `LICENSE.txt` come from the same commit.
+
+Do not edit these files. To refresh the copy, re-copy them from a named engine commit and record that commit here.

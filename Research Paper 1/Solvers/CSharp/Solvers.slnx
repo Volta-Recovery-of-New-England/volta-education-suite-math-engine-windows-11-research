@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Folder Name="/frontier/">
+    <Project Path="frontier/Ves.Precode.Frontier/Ves.Precode.Frontier.csproj" />
+    <Project Path="frontier/Ves.Precode.Theory/Ves.Precode.Theory.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ves.Precode.NumberTheory/Ves.Precode.NumberTheory.csproj" />
+  </Folder>
+</Solution>

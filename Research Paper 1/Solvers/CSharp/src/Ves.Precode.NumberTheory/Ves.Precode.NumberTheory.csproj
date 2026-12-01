@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>VoltaMathEngine.NumberTheory.Research</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- V2027 engine (built), frozen copy at engine commit 220ad011 (vendor/FROZEN.md): Group O, Group I, MU1 are consumed, not re-implemented. -->
+    <ProjectReference Include="..\..\vendor\VoltaMathEngine\VoltaMathEngine.csproj" />
+  </ItemGroup>
+</Project>

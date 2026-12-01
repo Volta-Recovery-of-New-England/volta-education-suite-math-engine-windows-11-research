@@ -1,0 +1,21 @@
+root = true
+
+[*]
+charset = utf-8-bom
+end_of_line = crlf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+
+[*.cs]
+dotnet_sort_system_directives_first = true
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_expression_bodied_methods = true:suggestion
+dotnet_diagnostic.IDE0005.severity = warning
+# Service-shaped APIs intentionally remain instance methods for dependency-compatible contracts.
+dotnet_diagnostic.CA1822.severity = none
+
+[*.xaml]
+indent_size = 2

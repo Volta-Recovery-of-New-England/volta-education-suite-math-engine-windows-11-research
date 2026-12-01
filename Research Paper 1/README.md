@@ -1,0 +1,84 @@
+# Research Paper 1: Computational Values and Solvers
+
+Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic derivations of abc triples.
+
+- `LIMITATIONS.md` covers:
+  - AI involvement and verification status;
+  - what the computations do and do not show;
+  - corrected claims.
+- `CITATION.cff` gives the citation details.
+
+## Theoretical Mathematics
+
+- `R10.6_theory.md`: theorem statements and proofs (A, A′, B, B′, S, E, R, P, Q, G; Conjecture C).
+- `R10.6_adversarial_review.md`:
+  - the independent review of those proofs and the literature;
+  - corrections to claims, kept separate from the original proofs;
+  - test results and publication readiness.
+
+## Computational Values
+
+- `R10.6 Minimal Derivation Norms/`
+  - `R10.6_certified_minimal_derivation_norms.xlsx`: the manuscript table.
+  - `R10.6_all_certified_rows_sorted.tsv` / `.xlsx`: every certified row, sorted by c.
+  - `R10.6_new_certified_rows.tsv` / `.xlsx`: certified rows not in Laniewski–Müller Table 1.
+  - `cert_check_long.tsv`: PARI/GP check of each certificate (`a b n status seconds`).
+  - The certificate files these tables name, `certs/<a>_<b>.gp`, are from an older run and are not included. Of them, only the rows that are also in `abc Triples/` have a certificate here.
+- `abc Triples/`
+  - `q1_100000.tsv` … `q1_1000000000.tsv`: every abc triple (quality > 1) with c up to 10^5 … 10^9 (`a b X`).
+  - `merged_all.out`: the certified minimal norm of 22,630 triples, one line each.
+    - This is every abc triple with c < 10^9 (22,316 triples).
+    - It also has 314 triples with larger c, up to 963,839,402,659.
+  - `va_now.tsv`: per-triple analysis: M, L*, Delta, sigma, Pasten's rho, and others.
+  - `l0_now.tsv`: lambda_1 of Lambda and of Lambda_0 for each triple.
+  - `gp_check_all.tsv`: PARI/GP verdict on each certificate.
+  - `certs/`: PARI/GP certificate files, named `<a>_<b>.gp`.
+- `Theorem Checks/`
+  - `theorem_check_now.txt`: Theorems A, A′, S and B and Corollary B′ tested on all 22,630 rows.
+  - `bprime.tsv`: exact Corollary B′ test on the 8,699 rows the cheap test did not settle.
+    8,217 hold, 0 violations, 482 hit the search budget (untested).
+  - `gen_r3.txt`, `gen_r4.txt`, `fam1_e30.txt`: independent generic tests (r = 3, r = 4, family (1) to 10^30).
+
+`SHA256SUMS` lists a SHA-256 hash for every file under `Computational Values/`.
+
+## Solvers
+
+- `CSharp/`: .NET 10 solvers (`Solvers.slnx`).
+  - `src/Ves.Precode.NumberTheory`: the shared library (lattices, LLL, factoring, arithmetic derivative).
+  - `frontier/Ves.Precode.Frontier`: the exact slice branch-and-bound solver for minimal norms.
+  - `frontier/Ves.Precode.Theory`: the theory checks (dual face, successive minima, mu).
+  - `vendor/VoltaMathEngine`: a frozen copy of the engine these projects build on (see `vendor/FROZEN.md`).
+- `PARI-GP/`: the independent certificate checker.
+  - `check_cert.gp`: checks one certificate.
+  - `tamper_test.gp`: checks that corrupted certificates are rejected.
+- `Python/`: the certification, verification and theory scripts.
+  - `route3.py`, `route3cert.py`, `slice.py`: solving and certificate writing.
+  - `gp_check.py`, `make_certs.py`: running the PARI/GP checker over many certificates.
+  - `verify_analyze.py`, `lambda0.py`, `merge_certs.py`, `theorem_check.py`, `bprime.py`: analysis of the certified set.
+  - `dual_face.py`, `r3_exact.py`, `r3_sharp.py`, `gen_check.py`, `fam1.py`: theory checks.
+
+## Reproducing and verifying
+
+Requirements:
+- the .NET 10 SDK;
+- Python 3 with `pip install -r Solvers/Python/requirements.txt`;
+- PARI/GP, with `gp` on PATH or the `GP` environment variable set.
+
+Run these commands from this folder (`Research Paper 1/`).
+
+```
+# build the C# solvers
+dotnet build Solvers/CSharp/Solvers.slnx -c Release
+
+# check one certificate with PARI/GP (prints 1 if valid)
+cd "Computational Values/abc Triples"
+echo 'read("../../Solvers/PARI-GP/check_cert.gp"); print(chkfile("certs/1_80.gp"))' | gp -q
+
+# check the dataset hashes (run from this folder)
+sha256sum -c SHA256SUMS
+
+# rerun the theorem checks on the certified set
+python Solvers/Python/theorem_check.py "Computational Values/abc Triples/va_now.tsv" "Computational Values/abc Triples/l0_now.tsv"
+```
+
+Scripts that read solver logs look for them in `Solvers/Python/runs/`. Set the `RUNS` environment variable to use another folder.
