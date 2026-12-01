@@ -30,7 +30,8 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
   - `R10.6_all_certified_rows_sorted.tsv` / `.xlsx`: every certified row, sorted by c.
   - `R10.6_new_certified_rows.tsv` / `.xlsx`: certified rows not in Laniewski–Müller Table 1.
   - `cert_check_long.tsv`: PARI/GP check of each certificate (`a b n status seconds`).
-  - Every row in these tables has its certificate in `abc Triples/certs/`, under the name `<a>_<b>.gp` that the tables give.
+  - Every row in these tables but one has its certificate in `abc Triples/certs/`, under the name `<a>_<b>.gp` that the tables give.
+    The exception is 33480783 + 445068860000000: writing its certificate took over 7,200 s, so there is no certificate file and no PARI/GP check (the tables say so in their last two columns).
 - `abc Triples/`
   - `q1_100000.tsv` … `q1_1000000000.tsv`: every abc triple (quality > 1) with c up to 10^5 … 10^9 (`a b X`).
   - `merged_all.out`: the certified minimal norm of 22,630 triples, one line each.
@@ -38,8 +39,8 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
     - It also has 314 triples with larger c, up to 963,839,402,659.
   - `va_now.tsv`: per-triple analysis: M, L*, Delta, sigma, Pasten's rho, and others.
   - `l0_now.tsv`: lambda_1 of Lambda and of Lambda_0 for each triple.
-  - `gp_check_all.tsv`: PARI/GP verdict on each certificate, 22,784 rows: the 22,630 above plus the 154 larger triples of the R10.6 tables.
-    22,773 are GP CHECKED. 11 were skipped because the check took over 120 s.
+  - `gp_check_all.tsv`: PARI/GP verdict on each certificate, 22,784 rows: the 22,630 above, the 153 R10.6 table triples not among them, and one further triple (1361889 + 540775242778736).
+    22,773 are GP CHECKED. 11 were skipped because the certificate took over 120 s; 9 of these have no certificate file.
   - `certs/`: PARI/GP certificate files, named `<a>_<b>.gp` (22,775 files).
 - `Theorem Checks/`
   - `theorem_check_now.txt`: Theorems A, A′, S and B and Corollary B′ tested on all 22,630 rows.

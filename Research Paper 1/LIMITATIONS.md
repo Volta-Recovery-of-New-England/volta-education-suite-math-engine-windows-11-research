@@ -20,7 +20,8 @@ DRAFT for the author's approval. The theorems and proofs are in `Theoretical Mat
 - **Certified minimal norms.** Each value in `merged_all.out` comes from an exact branch-and-bound search.
   - Each certificate is checked separately by `Solvers/PARI-GP/check_cert.gp`.
   - That checker was also written with AI assistance. It rejects every corrupted certificate in `tamper_test.gp`, but it has not been reviewed by a person.
-- **Certificates not checked.** 11 of the 22,784 certificates in `gp_check_all.tsv` were skipped because the PARI/GP check took over 120 s. The other 22,773 passed.
+- **Certificates not checked.** 11 of the 22,784 rows in `gp_check_all.tsv` were skipped because the certificate took over 120 s; 9 of them have no certificate file. The other 22,773 passed.
+  One R10.6 table row (33480783 + 445068860000000) has no certificate and no PARI/GP check, because writing the certificate took over 7,200 s.
 - **Population tested.** The 22,630 rows are abc triples (rad(abc) < c), not all coprime triples. Theorem checks on them are evidence about that population only.
 - **Finite ranges.** Finite data cannot prove or refute a statement about all triples. Absence of violations is evidence, not proof.
 - **Corollary B′ test.** 482 of the 8,699 rows in `bprime.tsv` hit the search budget. They are untested, not passed.
