@@ -47,7 +47,8 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
   - `src/Ves.Precode.NumberTheory`: the shared library (lattices, LLL, factoring, arithmetic derivative).
   - `frontier/Ves.Precode.Frontier`: the exact slice branch-and-bound solver for minimal norms.
   - `frontier/Ves.Precode.Theory`: the theory checks (dual face, successive minima, mu).
-  - `vendor/VoltaMathEngine`: a frozen copy of the engine these projects build on (see `vendor/FROZEN.md`).
+  - `vendor/VoltaMathEngine`: a frozen copy of the VES:ME V2027 engine these projects build on (see `vendor/FROZEN.md`).
+    `vendor/VESME_V2027_FILES.txt` lists every VES:ME V2027 file in this folder.
 - `PARI-GP/`: the independent certificate checker.
   - `check_cert.gp`: checks one certificate.
   - `tamper_test.gp`: checks that corrupted certificates are rejected.
