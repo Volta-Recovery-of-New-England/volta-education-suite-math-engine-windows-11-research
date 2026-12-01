@@ -28,7 +28,9 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
 - `R10.6 Minimal Derivation Norms/`
   - `R10.6_certified_minimal_derivation_norms.xlsx`: the manuscript table.
   - `R10.6_all_certified_rows_sorted.tsv` / `.xlsx`: every certified row, sorted by c.
-  - `R10.6_new_certified_rows.tsv` / `.xlsx`: certified rows not in Laniewski–Müller Table 1.
+  - `R10.6_new_certified_rows.tsv` / `.xlsx`: 448 certified rows, none in Laniewski–Müller Table 1.
+    These are the rows of the sorted table outside the manuscript table, plus 4 manuscript-table rows (56 of the 60 manuscript rows are left out).
+    All 499 rows not in Laniewski–Müller Table 1 are the rows of `R10.6_all_certified_rows_sorted.tsv` with `Reported in L-M Table 1` = No.
   - `cert_check_long.tsv`: PARI/GP check of each certificate (`a b n status seconds`).
   - Every row in these tables but one has its certificate in `abc Triples/certs/`, under the name `<a>_<b>.gp` that the tables give.
     The exception is 33480783 + 445068860000000: writing its certificate took over 7,200 s, so there is no certificate file and no PARI/GP check (the tables say so in their last two columns).
