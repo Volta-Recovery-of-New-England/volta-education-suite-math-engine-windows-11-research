@@ -23,7 +23,7 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
   - `R10.6_all_certified_rows_sorted.tsv` / `.xlsx`: every certified row, sorted by c.
   - `R10.6_new_certified_rows.tsv` / `.xlsx`: certified rows not in Laniewski–Müller Table 1.
   - `cert_check_long.tsv`: PARI/GP check of each certificate (`a b n status seconds`).
-  - The certificate files these tables name, `certs/<a>_<b>.gp`, are from an older run and are not included. Of them, only the rows that are also in `abc Triples/` have a certificate here.
+  - Every row in these tables has its certificate in `abc Triples/certs/`, under the name `<a>_<b>.gp` that the tables give.
 - `abc Triples/`
   - `q1_100000.tsv` … `q1_1000000000.tsv`: every abc triple (quality > 1) with c up to 10^5 … 10^9 (`a b X`).
   - `merged_all.out`: the certified minimal norm of 22,630 triples, one line each.
@@ -31,8 +31,9 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
     - It also has 314 triples with larger c, up to 963,839,402,659.
   - `va_now.tsv`: per-triple analysis: M, L*, Delta, sigma, Pasten's rho, and others.
   - `l0_now.tsv`: lambda_1 of Lambda and of Lambda_0 for each triple.
-  - `gp_check_all.tsv`: PARI/GP verdict on each certificate.
-  - `certs/`: PARI/GP certificate files, named `<a>_<b>.gp`.
+  - `gp_check_all.tsv`: PARI/GP verdict on each certificate, 22,784 rows: the 22,630 above plus the 154 larger triples of the R10.6 tables.
+    22,773 are GP CHECKED. 11 were skipped because the check took over 120 s.
+  - `certs/`: PARI/GP certificate files, named `<a>_<b>.gp` (22,775 files).
 - `Theorem Checks/`
   - `theorem_check_now.txt`: Theorems A, A′, S and B and Corollary B′ tested on all 22,630 rows.
   - `bprime.tsv`: exact Corollary B′ test on the 8,699 rows the cheap test did not settle.
