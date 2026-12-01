@@ -72,25 +72,35 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
 ## Reproducing and verifying
 
 Requirements:
-- the .NET 10 SDK;
-- Python 3 with `pip install -r Solvers/Python/requirements.txt`;
+- the .NET 10 SDK, version 10.0.400 or later (`Solvers/CSharp/global.json` pins it; .NET only reads that file when you run `dotnet` from `Solvers/CSharp/` or below);
+- Python 3 with `pip install -r Solvers/Python/requirements.txt` (where there is no `python` command, use `python3`);
 - PARI/GP, with `gp` on PATH or the `GP` environment variable set.
 
-Run these commands from this folder (`Research Paper 1/`).
+Run each command from this folder (`Research Paper 1/`).
 
 ```
 # build the C# solvers
 dotnet build Solvers/CSharp/Solvers.slnx -c Release
 
 # check one certificate with PARI/GP (prints 1 if valid)
-cd "Computational Values/abc Triples"
-echo 'read("../../Solvers/PARI-GP/check_cert.gp"); print(chkfile("certs/1_80.gp"))' | gp -q
+(cd "Computational Values/abc Triples" && echo 'read("../../Solvers/PARI-GP/check_cert.gp"); print(chkfile("certs/1_80.gp"))' | gp -q -s 2000000000)
 
-# check the dataset hashes (run from this folder)
+# check that corrupted copies of a certificate are rejected (ends "all tampered copies rejected: YES")
+(cd "Computational Values/abc Triples" && echo 'tamper("certs/100000000_387420489.gp")' | gp -q -s 2000000000 ../../Solvers/PARI-GP/check_cert.gp ../../Solvers/PARI-GP/tamper_test.gp)
+
+# check the dataset hashes
 sha256sum -c SHA256SUMS
 
-# rerun the theorem checks on the certified set
-python Solvers/Python/theorem_check.py "Computational Values/abc Triples/va_now.tsv" "Computational Values/abc Triples/l0_now.tsv"
+# rerun the theorem checks on the certified set and compare with the stored output
+python Solvers/Python/theorem_check.py "Computational Values/abc Triples/va_now.tsv" "Computational Values/abc Triples/l0_now.tsv" | diff --strip-trailing-cr - "Computational Values/Theorem Checks/theorem_check_now.txt"
 ```
+
+Notes:
+- `-s 2000000000` gives PARI/GP a 2 GB stack, as `make_certs.py` does. At gp's default 8 MB stack the largest certificate, `567487_43046721.gp`, fails with a stack overflow; with the larger stack it checks.
+- gp exits with code 0 even when a script errors, so read its output, not its exit code.
+- `tamper_test.gp` needs a certificate with at least one slice. `1_80.gp` has none, so use another, such as the one above.
+- `theorem_check.py` also writes `l0_now_Bprime_unsettled.tsv` next to `l0_now.tsv` (the rows `bprime.py` then tests). That file is not in `SHA256SUMS`; delete it afterwards to leave the folder as published.
+- `theorem_check_now.txt` has Windows (CRLF) line endings, hence `--strip-trailing-cr`. No output from `diff` means the results match.
+- The vendored engine is not in `Solvers.slnx`, so it builds in its default Debug configuration.
 
 Scripts that read solver logs look for them in `Solvers/Python/runs/`. Set the `RUNS` environment variable to use another folder.
