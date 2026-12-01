@@ -3,7 +3,7 @@ VES:ME V2027 (Volta Math Engine) files in this folder
 Every file listed below is a verbatim copy from the VES:ME V2027 engine repository
 (volta-education-suite-math-engine-windows11, commit 220ad011c023d38460a125a921774d8fdc464e7d, 2026-11-26).
 They are not part of the Research Paper 1 solvers themselves; the solvers build on them. See FROZEN.md.
-These files keep the engine's own license (vendor/LICENSE.txt). Do not edit them.
+In this repository they are released under the repository's Apache-2.0 license (the engine's own LICENSE.txt was removed on 2026-12-01 by the copyright holder's decision). Do not edit them.
 Not from V2027: FROZEN.md and this file. Every other file under Solvers/ is Research Paper 1 code.
 
 Paths are relative to the Research Paper 1 folder.
@@ -11,7 +11,6 @@ Paths are relative to the Research Paper 1 folder.
 Solvers/CSharp/vendor/.editorconfig
 Solvers/CSharp/vendor/Directory.Build.props
 Solvers/CSharp/vendor/Directory.Packages.props
-Solvers/CSharp/vendor/LICENSE.txt
 Solvers/CSharp/vendor/VoltaMathEngine/Acceleration/AccelerationCodes.cs
 Solvers/CSharp/vendor/VoltaMathEngine/Acceleration/AccelerationOperations.cs
 Solvers/CSharp/vendor/VoltaMathEngine/Acceleration/CoefficientAsymptotics.cs

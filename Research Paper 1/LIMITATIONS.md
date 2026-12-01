@@ -55,4 +55,5 @@ These corrections were found by the adversarial review (its §1) and are now mad
 ## Licensing
 
 - The repository is Apache-2.0.
-- `Solvers/CSharp/vendor/VoltaMathEngine` keeps the license text of the engine it was copied from (`vendor/LICENSE.txt`).
+- This includes the vendored VES:ME V2027 engine in `Solvers/CSharp/vendor/`, which the copyright holder releases here under Apache-2.0.
+- `vendor/VoltaMathEngine/NumericalMethods/Approximation/SobolDirectionNumbers.cs` contains Sobol direction numbers by F. Y. Kuo and S. Joe and keeps their BSD-style notice, as that notice requires.
