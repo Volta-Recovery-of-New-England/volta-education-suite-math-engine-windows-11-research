@@ -8,7 +8,10 @@ DRAFT for the author's approval. The theorems and proofs are in `Theoretical Mat
 - Only an AI has checked the proofs in `R10.6_theory.md`. No mathematician has read them yet.
   - Every theorem, lemma and proposition is therefore **pending independent mathematical review**, including Theorem S.
   - Agreement between AI systems is not counted as verification.
-- Nothing is formally verified (no Lean or other proof assistant).
+- Formal verification is partial. `Lean/` checks 80 theorems in Lean 4 with Mathlib, with no `sorry` and only Lean's standard axioms (`Lean/AXIOMS.txt`).
+  - Covered: Proposition G; Lemma V (general case); Lemma P; the algebraic parts of Lemma R; the arithmetic of Theorem S; §3.1 weak duality and breakpoint values; §3.2; Lemma D (weak direction); the one-dimensional and ratio steps of Theorems A, A′, B and Proposition Q; appendix §10.3–10.5.
+  - Not covered: Minkowski's second theorem (not in Mathlib), Lemmas 1, 2 and E, the lattice geometry of Theorems A, A′ and B, strong LP duality (§3.1 equality, §10.1 strong direction), §10.2, Corollary B′, Conjecture C. So no theorem, Theorem S included, is fully formally verified.
+  - A Lean proof shows the Lean statement is true. Whether each Lean statement says what the paper says has been checked only by an AI.
   - "Tested" means exact integer or rational computation over finite ranges.
   - "Re-derived" means a step-by-step reconstruction by an AI.
 
@@ -21,6 +24,16 @@ DRAFT for the author's approval. The theorems and proofs are in `Theoretical Mat
 - **Population tested.** The 22,630 rows are abc triples (rad(abc) < c), not all coprime triples. Theorem checks on them are evidence about that population only.
 - **Finite ranges.** Finite data cannot prove or refute a statement about all triples. Absence of violations is evidence, not proof.
 - **Corollary B′ test.** 482 of the 8,699 rows in `bprime.tsv` hit the search budget. They are untested, not passed.
+
+## Deferred work (research applications)
+
+Research Paper 1 is closed in its current scope. The following are not part of it and are left for later work:
+
+- Formalising the rest of the theory in Lean: Minkowski's second theorem and Lemmas 1 and 2 (Theorem B, Corollary B′); Lemma E and the lattice geometry of Theorems A and A′ (completing Theorem S); strong LP duality (§3.1, §10.1); the search theorem of §10.2.
+- Independent mathematical review of every proof, and human review of each Lean statement against the paper.
+- A literature search with library access on the originality of Theorem S.
+- The 482 Corollary B′ rows that hit the search budget, the 11 certificates whose PARI/GP check exceeded 120 s, and the one R10.6 table row whose check exceeded 7,200 s.
+- Conjecture C: whether any absolute constant exists (§8 of the theory lists the open questions).
 
 ## Corrected claims
 

@@ -3,7 +3,8 @@
 Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic derivations of abc triples.
 
 - `LIMITATIONS.md` covers:
-  - AI involvement and verification status;
+  - AI involvement and verification status (including what Lean does and does not check);
+  - deferred work;
   - what the computations do and do not show;
   - corrected claims.
 - `CITATION.cff` gives the citation details.
@@ -15,6 +16,12 @@ Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic d
   - Appendix: proofs that the algorithms behind the data are exact.
   - Math is written in LaTeX and renders on GitHub.
 - `R10.6_adversarial_review.md`: the record of the review of those proofs: what was checked, the corrections (all now made in `R10.6_theory.md`) and the test runs.
+
+## Lean
+
+- `Lean/`: Lean 4 (Mathlib v4.36.0) proofs of parts of the theory. 80 theorems, no `sorry`, standard axioms only.
+  - `Lean/README.md` maps each paper section to its Lean theorems and lists what is not formalised.
+  - Build: `cd Lean && lake exe cache get && lake build`. `lake env lean Axioms.lean` reprints `AXIOMS.txt`.
 
 ## Computational Values
 
