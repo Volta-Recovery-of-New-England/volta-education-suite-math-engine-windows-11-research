@@ -1,11 +1,11 @@
 # Limitations
 
-DRAFT for the author's approval. Details and evidence are in `Theoretical Mathematics/R10.6_adversarial_review.md`.
+DRAFT for the author's approval.
 
 ## AI involvement and verification status
 
-- The solvers, scripts, certificates and the adversarial review were produced with AI assistance (Claude, Anthropic).
-- Only an AI has checked the proofs in `R10.6_theory.md`. No mathematician has read them yet.
+- The solvers, scripts, certificates and an adversarial review of the proofs were produced with AI assistance (Claude, Anthropic).
+- Only an AI has checked the proofs of the theorems tested here. No mathematician has read them yet. The proofs are not part of this release.
   - Every theorem, lemma and proposition is therefore **pending independent mathematical review**, including Theorem S.
   - Agreement between AI systems is not counted as verification.
 - Nothing is formally verified (no Lean or other proof assistant).
@@ -24,7 +24,7 @@ DRAFT for the author's approval. Details and evidence are in `Theoretical Mathem
 
 ## Corrected claims
 
-These corrections are listed in §1 of the adversarial review. `R10.6_theory.md` is kept as originally written.
+These corrections came out of the adversarial review and apply to earlier working notes, which are not included.
 
 - **Upper bounds for M already exist.** Pasten's Siegel-lemma bound, recalled by Laniewski–Müller, gives M ≤ ω(abc)·c·log c/(2 log 2). Theorems A, A′ and B are not the first upper bounds. They are lattice-geometric bounds of a different kind.
 - **Lemma P.** It needs its stated hypothesis: the P-coordinate is not identically 0 on Λ₀. It shows only that the bound in Corollary B′ is at least L* + P/2. That this bound is loose is an observation on data.
