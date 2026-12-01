@@ -1,14 +1,20 @@
 # Research Paper 1: Computational Values and Solvers
 
-Data and code for the R10.6 work on minimal norms of Pasten arithmetic derivations of abc triples.
+Data, code and theory for the R10.6 work on minimal norms of Pasten arithmetic derivations of abc triples.
 
 - `LIMITATIONS.md` covers:
   - AI involvement and verification status;
   - what the computations do and do not show;
   - corrected claims.
 - `CITATION.cff` gives the citation details.
-- The theorem statements and proofs (Theorems A, A′, B, S and Corollary B′) will appear in the accompanying paper.
-  They are not part of this release.
+
+## Theoretical Mathematics
+
+- `R10.6_theory.md`: theorem statements and proofs (A, A′, B, B′, S, E, R, P, Q, G; Conjecture C).
+- `R10.6_adversarial_review.md`:
+  - the independent review of those proofs and the literature;
+  - corrections to claims, kept separate from the original proofs;
+  - test results and publication readiness.
 
 ## Computational Values
 
