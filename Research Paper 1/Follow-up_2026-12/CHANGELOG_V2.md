@@ -1,6 +1,6 @@
 # Changelog
 
-## V2 (2026-12-02; published on GitHub, not yet deposited on Zenodo)
+## V2 (2026-12-02; published on GitHub at commit `2b63c28`; deposited on Zenodo 2026-12-03, DOI 10.5281/zenodo.24766315)
 
 Added the folder `Follow-up_2026-12/`. No V1 file changed.
 

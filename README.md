@@ -5,13 +5,18 @@ This repository holds one research paper and a later follow-up to it.
 | Folder | What it is | Status |
 |---|---|---|
 | `Research Paper 1/` | **V1.** The R10.6 paper: certified minimal norms `M` of Pasten derivations of abc triples, the theory note (Theorems A, A′, B, S; Corollary B′; Conjecture C), the Lean project (80 theorems), data and solvers. | Closed in its scope. Published on Zenodo. The V2 addition changes none of its existing files. |
-| `Follow-up_2026-12/` (inside `Research Paper 1/`) | **V2.** New results found on 2026-12-01/02: the sharp constant for coprime triples with ω = 3, its unique extremizer, and a gap theorem. Written proofs, a Lean project (702 declarations), exact computations, adversarial reviews. | A separate, versioned addition. Published on GitHub (this repository, 2026-12-02). Not yet deposited on Zenodo. |
+| `Follow-up_2026-12/` (inside `Research Paper 1/`) | **V2.** New results found on 2026-12-01/02: the sharp constant for coprime triples with ω = 3, its unique extremizer, and a gap theorem. Written proofs, a Lean project (702 declarations), exact computations, adversarial reviews. | A separate, versioned addition. Published on GitHub (this repository, 2026-12-02; release commit `2b63c28`) and deposited on Zenodo as version 2 (2026-12-03, DOI 10.5281/zenodo.24766315). |
 | `LICENSE` | Apache-2.0 for the whole repository. | |
 
 **The Zenodo deposit is the reference copy of V1.** The `Research Paper 1/` folder here was assembled
 and edited on GitHub on 2026-12-01 (theory rewrite for readability, certificate-coverage wording,
 licence cleanup; see `git log -- "Research Paper 1"`). It has not been compared byte-for-byte with the
 Zenodo files, so cite the Zenodo record, not this folder, for V1.
+
+**V2 on Zenodo.** V2 is deposited as the Zenodo record [10.5281/zenodo.24766315](https://doi.org/10.5281/zenodo.24766315) (version 2, 2026-12-03; all versions: [10.5281/zenodo.24705746](https://doi.org/10.5281/zenodo.24705746)). That record holds the V2 overview
+manuscript and a pointer to the source code; the Lean project, data, certificates and follow-up notes
+themselves are in this repository at commit `2b63c2804e72a0c386fa70a6e60a7c5f1e386820`. The V1 record
+(10.5281/zenodo.24705747) is unchanged.
 
 **Nothing here has been read by a mathematician.** All proofs, code, Lean statements and reviews were
 produced with an AI (Claude, Anthropic). Agreement between AI systems is not counted as verification.
