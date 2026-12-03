@@ -109,7 +109,7 @@ F5 §3 was written with the constants of $`\delta = 115/704`$. Re-reading it at 
 
 | §3 step | $`\delta`$-dependent ingredient | At $`\delta = 1/13`$ |
 |---|---|---|
-| B1-A | $`s \le 1/\gamma`$ | $`s \le 12`$: script uses `smax` $`= \lfloor 1/\gamma\rfloor`$, constants `smax(smax+1)/δ` (the note's "30", "15" are the `smax = 5` values) |
+| B1-A | $`s \le 1/\gamma`$ | $`s \le 1/\gamma = 12`$, so $`s \le 11`$ since $`s`$ is an odd prime (as the auditor's recomputation below uses). The script uses the larger cap `smax` $`= \lfloor 1/\gamma\rfloor = 12`$ (a superset), constants `smax(smax+1)/δ` and `smax(smax+1)/(2δ)` (the note's "30", "15" are the `smax = 5` values) |
 | B1-B, $`R_p \gt 1`$ | $`\mathrm{term}_s \ge 3R_p \gt \tau`$ | needs $`\tau \lt 3`$: $`26/15`$ ✓ |
 | B1-B, $`e \ge 3`$ | $`s \le p/(e\gamma) \lt p^e`$ and the pinning lemma, both from $`e\gamma\cdot 3^{e-1} \gt 1`$ | $`3\cdot 9/12 \gt 1`$; asserted at runtime (`den > 0`) ✓ |
 | B1-B, $`e = 2`$ | $`\mathrm{term}_{p^2} \ge s \ge 3 \gt \tau`$; $`k \le 8\tau`$; $`p^2 \le 2^k + s`$ | $`k \le 13`$, $`p \le 93`$. The job enumerates **every** arrangement of the third member ($`p^2 \pm 2^k`$, $`2^k - p^2`$). So it does not need $`s \lt p^2`$, which fails at $`\delta = 1/13`$ for $`p \in \{3, 5\}`$. The resulting triples $`4+9=13`$, $`8+9=17`$, $`4+25=29`$ are enumerated (A″ bound 1, ratio 1; GP-certified, §3) |

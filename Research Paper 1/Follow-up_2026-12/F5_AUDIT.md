@@ -251,7 +251,7 @@ The note says "a polynomial against an exponential" but gives no inequality.
 
 **Evidence (the missing arguments).** Each was checked numerically in `caps.py`.
 
-- **B1-A.** Let $`X = \max(k, e)`$. Then $`2^X \le \max(2^k, 3^e) \le \max(30X^3/\delta, 15X^4/\delta)`$, which fails for $`X \ge 40`$. A re-scan of a 1000×1000 box gives the same $`k \le 19`$, $`e \le 14`$, 130 pairs.
+- **B1-A.** Let $`X = \max(k, e)`$. Then $`2^X \le \max(2^k, 3^e) \le \max(30X^3/\delta, 15X^4/\delta)`$, which fails for $`X \ge 40`$ (true but not sharp; the exact threshold, recomputed in the Resolution below, is $`X \ge 26`$). A re-scan of a 1000×1000 box gives the same $`k \le 19`$, $`e \le 14`$, 130 pairs.
 - **B3a.** Let $`X = \max(k, e, f)`$. Then
   ```math
   2^X \le \max(2^k, 3^e, 3^f) \le N_b \le K_b\cdot r^3/\delta \le X^8/(\gamma^3\delta),

@@ -232,7 +232,7 @@ Here $`k = 1`$ (the member $`2`$) and $`e, f \ge 2`$. Then $`\lvert p^e - s^f\rv
    ```math
    p^e - 2 \le s^f \le (f/e)^f\cdot p^f \lt p^f.
    ```
-2. **$`e = f`$ is impossible.** For odd $`e`$, $`\lvert p^e - s^e\rvert \ge 2\cdot 9`$. For even $`e`$, it is $`\equiv 0 \pmod 8`$.
+2. **$`e = f`$ is impossible.** For odd $`e`$ (so $`e \ge 3`$), $`\lvert p^e - s^e\rvert = \lvert p - s\rvert\,(p^{e-1} + p^{e-2}s + \dots + s^{e-1}) \ge 2\cdot(p^2 + ps + s^2) \ge 2\cdot 49`$, since $`p, s`$ are distinct odd primes. For even $`e`$, odd squares are $`\equiv 1 \pmod 8`$, so $`p^e - s^e`$ is a nonzero multiple of 8.
 3. **So $`e \lt f`$.** Then $`s \ge \gamma fp/e`$ together with $`s^f \le p^e + 2`$ gives
    ```math
    p^{f-e} \le \Big(\frac{e}{\gamma f}\Big)^f\cdot\Big(1 + \frac{2}{3^e}\Big).

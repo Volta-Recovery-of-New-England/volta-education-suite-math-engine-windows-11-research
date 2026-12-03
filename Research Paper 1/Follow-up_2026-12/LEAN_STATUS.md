@@ -136,11 +136,15 @@ audit was done by the author AI, so it is no substitute for a human reader.
 | `supn` | $`\max_i \lvert x_i \rvert`$ | yes (the sup norm) |
 | `TheoremS` / `BoundS` / `SharpS` | See the explanation below the table. | It is **stronger** than the true-value statement; see below. |
 
-**What `TheoremS` / `BoundS` / `SharpS` mean.** For every real `z` in the plane with `supn z ≤ 1` and
+**What `TheoremS` / `BoundS` / `SharpS` / `StrictS` mean.** For every real `z` in the plane with `supn z ≤ 1` and
 `W(z) = L1 > 0`, every `u ∈ intPlane` with `W(u) = Δ > 0` (no divisibility condition: `Δ` is any
 positive `W`-value), `M` = the minimum of `supn` over lattice points with `W ≠ 0` (this is the `M′`
-quantity of the notes, not the minimum over `W = Δ`), and `lam` = $`\lambda_1`$:
-`M ≤ c · max(Δ/L1, lam)`.
+quantity of the notes, not the minimum over `W = Δ`), and `lam` = $`\lambda_1`$, the conclusion is:
+
+- `BoundS R` (`Top.lean`): `R M (max (Δ/L1) lam)`, for an arbitrary relation `R`;
+- `SharpS c0` (`Top.lean`): `M ≤ c0 * max (Δ/L1) lam`, i.e. `BoundS` with `R M D := M ≤ c0 * D`;
+- `StrictS c0` (`Unique.lean`): `M < c0 * max (Δ/L1) lam` (strict);
+- `TheoremS` (`Omega3.lean`): `M < 3/2 * max (Δ/L1) lam` (strict, constant 3/2; `TheoremS_iff` states that it is `BoundS` with `R M D := M < 3/2 * D`).
 
 **Why it is stronger.** It is **stronger** than the true-value statement. The true
 $`L_1`$ (maximum of $`W`$ on the section) and the true $`\Delta`$ (the least positive $`W`$-value) are

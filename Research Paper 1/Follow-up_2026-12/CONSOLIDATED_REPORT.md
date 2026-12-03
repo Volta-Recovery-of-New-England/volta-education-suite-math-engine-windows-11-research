@@ -371,7 +371,7 @@ This audit was done by AI agents and is no substitute for a human referee.
    - The F4 Lean files are specialized to 819/704, and family 1 at $`\delta = 1/13`$ reaches $`p \le 330067`$ for $`e = 2`$.
 2. The completeness test in the $`\delta = 1/13`$ audit is weak, with only one target triple.
 3. Equality in Theorem A″ and strict weakness of the case-(ii) refinement are not investigated; they are deferred by the directive.
-4. Everything listed under "Still not formalised" above ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.
+4. Everything listed under "Still not formalised" in [`LEAN_STATUS.md` §8](LEAN_STATUS.md#8-still-not-formalised) ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.
 
 ## Update of 2026-12-02 (night): F6 formalised
 
@@ -463,7 +463,7 @@ This audit was done by AI agents and is no substitute for a human referee.
 3. The supremum over family 1 without 2048 and 65, and the class-(b) supremum (observed to be 1), are not determined; the $`\delta' = 1/25`$ class-(b) bound $`\lt 26/25`$ (F6.3) is not formalized.
 4. Equality in Theorem A″ and strict weakness of the case-(ii) refinement: not investigated (deferred by the directive until the principal objectives were met; they now are).
 5. The Lean sources are tracked only as snapshots under `docs/followup_2026-12/lean/`; the author's local Lean checkout was not itself under version control for these files.
-6. Everything under "Still not formalised" above ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.
+6. Everything under "Still not formalised" in [`LEAN_STATUS.md` §8](LEAN_STATUS.md#8-still-not-formalised) ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.
 
 ## Update of 2026-12-02 (late night): V2 consolidation
 
@@ -517,4 +517,4 @@ Axioms of all of them: `[propext, Classical.choice, Quot.sound]` (`AXIOMS_F6.txt
 4. Equality in Theorem A″ and strict weakness of the case-(ii) refinement: **deferred**, not started (outside the V2 scope; requires explicit go-ahead).
 5. $`M = 117`$ and $`\lambda_1 = 89`$ have no published cross-check.
 6. No independent human review of the Lean statements has been done; the audits are machine/agent audits.
-7. Everything under "Still not formalised" ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.
+7. Everything under "Still not formalised" in [`LEAN_STATUS.md` §8](LEAN_STATUS.md#8-still-not-formalised) ($`r \ge 4`$ geometry of numbers, etc.) is unchanged.

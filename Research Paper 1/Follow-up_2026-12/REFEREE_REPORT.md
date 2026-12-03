@@ -9,7 +9,7 @@
   - the follow-up material in this folder.
 - **Earlier review.** This report builds on `precode/frontier/notes/R10.6_adversarial_review.md` (the "earlier review"). Its corrections C1–C7 are already in the published theory note, and are not repeated unless something new was found.
 - **Findings in brief.** No critical (S1) issue was found. Four major (S2) points, five minor (S3) points and four notes (S4) are listed below.
-- **Interim content.** Some counts and statuses below were written during the night of 2026-12-01 to 2026-12-02 (for example 235 declarations, 272 of 482 rows, "not machine-checked"). They are kept as the history record and marked. The final status of the main results is in the "Principal result" block of `CONSOLIDATED_REPORT.md`.
+- **Interim content.** Some counts and statuses below were written during the night of 2026-12-01 to 2026-12-02 (for example 235 declarations, 272 of 482 rows, "not machine-checked"). They are kept as the history record and marked. The final figures are 702 `theorem`/`lemma` declarations, and for the Corollary B′ rerun all 482 rows finished: 383 hold, 99 still at budget, 0 violations. The final status of the main results is in the "Principal result" block of `CONSOLIDATED_REPORT.md`.
 
 ## Contents
 

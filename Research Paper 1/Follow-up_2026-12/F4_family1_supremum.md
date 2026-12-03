@@ -59,6 +59,8 @@ Then (A) gives $`\delta\cdot e\cdot p^{e-1}/d \le e_1e_2r_1r_2/h^2`$, so
 p^{e-1} \le \frac{e_1e_2r_1r_2}{\delta\cdot h}.
 ```
 
+**Exponent 1.** If $`e = 1`$ (the prime-power member is a prime), the ratio is 1 by F1 (F3.4 with $`K_0 \le m`$, F3 §4), so it is not $`\ge 1 + \delta`$. Hence $`e \ge 2`$ from now on.
+
 **Step 3a ($`p`$ odd).**
 
 1. $`N = p^e \pm 1`$ is even. Label $`r_1 = 2`$ and $`r_2 = r`$, an odd prime.
@@ -76,17 +78,17 @@ p^{e-1} \le \frac{e_1e_2r_1r_2}{\delta\cdot h}.
   f'/f \ge \big((e-1) - 2e/\ln(x^e + 1)\big)/x.
   ```
   So $`f`$ is increasing once $`\ln(x^e + 1) \gt 2e/(e-1)`$. That holds for $`x \ge 8`$ when $`e = 2`$, and for $`x \ge 3`$ when $`e \ge 3`$.
-- So for each $`e`$, the condition fails for every $`p`$ beyond the first failure at some $`p \ge 8`$.
-- Once the condition fails at $`p = 3`$ (for $`e \ge 3`$), it fails for all $`p`$, and for all larger $`e`$, because $`3^{e-1}`$ gains a factor 3 per step while $`(e+1)^2`$ gains less.
+- Since $`\lfloor \log_3(x^e+1)\rfloor \le \log_3(x^e+1)`$, the condition at $`p`$ implies $`f(p) \le C`$. So for each $`e`$, once $`f(p_0) \gt C`$ at some $`p_0`$ in the increasing range ($`p_0 \ge 8`$ for $`e = 2`$, $`p_0 \ge 3`$ for $`e \ge 3`$), the condition fails for every $`p \ge p_0`$.
+- **No odd $`p`$ for $`e \ge 10`$.** At $`p = 3`$, $`\log_3(3^e + 1) \lt e + 0.001`$ for $`e \ge 10`$. The inequality $`3^{e-1} \gt C\,(e + 0.001)^2`$ holds at $`e = 10`$ ($`19683 \gt 125.42 \cdot 100.02`$), and it persists as $`e`$ grows: the left side gains a factor 3 per step, the right side a factor $`((e+1.001)/(e+0.001))^2 \le (11.001/10.001)^2 \lt 1.22`$. So $`f(3) \gt C`$ for every $`e \ge 10`$, and by monotonicity ($`e \ge 3`$, $`x \ge 3`$) the condition fails for every odd prime $`p`$. Hence $`e \le 9`$.
 
-The region is: $`e = 2`$, $`p \le 45263`$; $`e = 3`$, $`p \le 139`$; $`e = 4`$, $`p \le 23`$; $`e = 5`$, $`p \le 7`$; $`e = 6`$, $`p \le 5`$; $`e = 7, 8, 9`$, $`p = 3`$. That is 4,744 pairs $`(p, e)`$.
+The region is: $`e = 2`$, $`p \le 45263`$; $`e = 3`$, $`p \le 139`$; $`e = 4`$, $`p \le 23`$; $`e = 5`$, $`p \le 7`$; $`e = 6`$, $`p \le 5`$; $`e = 7, 8, 9`$, $`p = 3`$. That is 4,744 pairs $`(p, e)`$. It was found by checking the floored condition directly for every odd prime below $`p_0`$, where $`p_0`$, the first integer in the increasing range with $`f(p_0) \gt C`$, is 48359, 155, 27, 12, 7, 5, 4, 4 for $`e = 2, \dots, 9`$. Beyond $`p_0`$ the condition fails by the monotonicity above.
 
 **Step 3b ($`p = 2`$).** $`N`$ is odd, so $`r_1, r_2 \ge 3`$.
 
 - **Shape $`e_1 = e_2 = 1`$.**
   - Here $`h = g = d = 1`$ and $`A' = e\cdot 2^{e-1}`$.
   - (A) gives $`\delta\cdot e\cdot 2^{e-1} \le r_1r_2 = N \le 2^e + 1`$.
-  - So $`e \le (2/\delta)(1 + 2^{-e}) \lt 12.25`$, that is, $`e \le 12`$.
+  - So $`e \le (2/\delta)(1 + 2^{-e})`$, with $`2/\delta = 1408/115 = 12.243\ldots`$. If $`e \ge 13`$, the right side is at most $`(1408/115)(1 + 2^{-13}) \lt 12.25 \lt 13`$, a contradiction. Hence $`e \le 12`$.
 - **Other shapes.**
   - $`2^{e-1} \ge (N - 1)/2`$, so (A′) gives $`N - 1 \le 2e_1e_2r_1r_2/\delta`$, that is,
     ```math

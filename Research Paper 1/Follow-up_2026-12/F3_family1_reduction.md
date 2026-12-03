@@ -61,7 +61,7 @@ M = \min_{t \ge 1} \max\big(g't,\ N(A't)\big).
    - In both cases $`\Lambda = \{(y, x_1, x_2) \in \mathbb{Z}^3 : A y = G_1x_1 + G_2x_2\}`$ and $`W = A y`$.
 2. **Description of $`\Lambda`$.** Dividing by $`d`$: $`A'y = g'(b_1x_1 + b_2x_2)`$. As $`\gcd(A', g') = 1`$, $`g' \mid y`$; write $`y = g't`$, then $`b_1x_1 + b_2x_2 = A't`$. Conversely every such $`(t, x)`$ gives a point. This is the description of $`\Lambda`$.
 3. **$`\Delta`$.** $`W = A g' t`$, and $`t = 1`$ is attained ($`\gcd(b_1, b_2) = 1`$), so $`W(\Lambda) = A g' \mathbb{Z}`$ and $`\Delta = A g'`$.
-4. **$`L_1`$ and $`L^*`$.** $`L_1 = \max\{A y : |y|, |x_1|, |x_2| \le 1,\ A y = G_1x_1 + G_2x_2\} = \min(A, G_1 + G_2)`$ (take $`x_1 = x_2 = 1`$ and $`y = \min(1, (G_1+G_2)/A)`$; neither bound can be exceeded). Then
+4. **$`L_1`$ and $`L^*`$.** $`L_1 = \max\{A y : \lvert y\rvert, \lvert x_1\rvert, \lvert x_2\rvert \le 1,\ A y = G_1x_1 + G_2x_2\} = \min(A, G_1 + G_2)`$. Upper bound: $`A y \le A`$ because $`\lvert y\rvert \le 1`$, and $`A y = G_1x_1 + G_2x_2 \le G_1 + G_2`$. Attainment: if $`A \le G_1 + G_2`$, take $`y = 1`$ and $`x_1 = x_2 = A/(G_1+G_2)`$; if $`A \gt G_1 + G_2`$, take $`x_1 = x_2 = 1`$ and $`y = (G_1+G_2)/A`$. Then
    ```math
    L^* = A g' / \min(A, G_1+G_2) = \max\big(g',\ A g'/(gB)\big) = \max(g', A'/B).
    ```

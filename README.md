@@ -135,6 +135,23 @@ Found during V2:
 - **Sharpness of Theorem A″** was first supported only by a rounded numerical value `1.0000`. It now
   rests on an exact witness, `lin = (−1, 1, 3)`, `w = (−6, 6, −3)`, with `M = 2` equal to the bound.
   A characterisation of the equality cases is still not known. (`F5_theoremA2_classb.md`)
+- **Proof-text corrections of 2026-12-02 (final stage).** Three justifications in the written
+  proofs had defects. The statements they support were true, and they are unchanged:
+  - F3.2 step 4: the witness given for `L₁ = min(A, G₁ + G₂)` did not satisfy the constraint
+    `Ay = G₁x₁ + G₂x₂` when `A < G₁ + G₂`. It is replaced by a witness for each case. (`F3_family1_reduction.md`)
+  - F4 step 3b: the chain "`e ≤ (2/δ)(1 + 2⁻ᵉ) < 12.25`" was not valid for small `e`. It is replaced by
+    a contradiction argument for `e ≥ 13`. (`F4_family1_supremum.md`)
+  - F4 step 3a: the finiteness of the odd-`p` region was argued informally. It is now argued
+    rigorously, with the case `e = 1` stated. The region (4,744 pairs `(p, e)`) is unchanged and was
+    recomputed exactly. (`F4_family1_supremum.md`)
+- **Paraphrase of the Lean statements.** `LEAN_STATUS.md` gave the conclusion of
+  `TheoremS`/`BoundS`/`SharpS` as `M ≤ c · max(Δ/L₁, λ₁)`. In Lean, `TheoremS` is strict
+  (`M < 3/2 · max(…)`), `SharpS c0` is `M ≤ c0 · max(…)`, `StrictS c0` is strict, and `BoundS R` takes an
+  arbitrary relation `R`. The text now says exactly this. (`LEAN_STATUS.md`)
+- **Clarifications with no change of content:** the F6 bound `s ≤ 12` at δ = 1/13 is now stated as
+  `s ≤ 11` (`s` is an odd prime; the script's cap 12 is a superset); F5 B2 now gives the sharper
+  `|pᵉ − sᵉ| ≥ 2·49`; and the F5 audit's non-sharp threshold "`X ≥ 40`" now notes the exact one,
+  `X ≥ 26`.
 - **Superseded runs.** The first ratio sweep had a logging bug and is superseded by
   `precode/runs/frontier/ratio_sweep/run2/` (the first run is not in this bundle; do not cite it;
   `REFEREE_REPORT.md` m2). The first δ = 1/13 family-1 run checked `2^e` only to `e = 25` and is
