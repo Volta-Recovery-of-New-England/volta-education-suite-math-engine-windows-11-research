@@ -6,10 +6,11 @@ kept separate from V1 and versioned on their own.
 **Status.**
 
 - **Published on GitHub** (2026-12-02), in the `main` branch of the public research repository, as
-  `Research Paper 1/Follow-up_2026-12/`. **Not yet deposited on Zenodo.** The V1 Zenodo package is
-  unchanged.
-- A Zenodo V2 deposit would carry every V1 file unchanged and add this folder (or
-  `Follow-up_2026-12.zip`).
+  `Research Paper 1/Follow-up_2026-12/` (release commit `2b63c2804e72a0c386fa70a6e60a7c5f1e386820`).
+- **Deposited on Zenodo** (2026-12-03) as the Zenodo record [10.5281/zenodo.24766315](https://doi.org/10.5281/zenodo.24766315) (version 2, 2026-12-03; all versions: [10.5281/zenodo.24705746](https://doi.org/10.5281/zenodo.24705746)).
+  The record holds the V2 overview manuscript and a pointer to the source code; the files of this
+  folder are cited from this repository at the commit above. The V1 Zenodo record
+  (10.5281/zenodo.24705747) is unchanged.
 - **Take the V1 files from the Zenodo record itself, not from the local Downloads copy.** The local
   copy's `README.md` was overwritten after publication. V1's `SHA256SUMS` lists only the data files,
   not the top-level README/LIMITATIONS, so it cannot detect that.
