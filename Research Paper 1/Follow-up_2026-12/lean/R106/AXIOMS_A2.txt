@@ -1,0 +1,1 @@
+'R106.APrime2.theoremA''_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'R106.F3.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.F3.F3b_family1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.F3.F3b_family1b' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+import R106
+#print axioms R106.Fam1Cert.sharp_of_facts
+#print axioms R106.Fam1Cert.sharp_t65
+#print axioms R106.Fam1Cert.sharp_t2048
+#print axioms R106.Fam1Proof.fam1Hyp_of_red
+#print axioms R106.Fam1Proof.fam1HypS_of_red
+#print axioms R106.Fam1Chk.chkA_ok
+#print axioms R106.Fam1Chk.chkB1_ok
+#print axioms R106.Fam1Chk.chkB2_ok
+#print axioms R106.Fam1Red.strict_iff
+#print axioms R106.Fam1Red.red_core
+#print axioms R106.Fam1Red.caseA
+#print axioms R106.Fam1Red.caseB1
+#print axioms R106.Fam1Red.caseB2
+#print axioms R106.Fam1Red.f4Red
+#print axioms R106.Fam1Red.fam1Hyp
+#print axioms R106.Fam1Red.fam1HypS
+#print axioms R106.Fam1Red.c3_eq_classB
+#print axioms R106.Fam1Red.c3_unique_classB

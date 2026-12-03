@@ -1,0 +1,3 @@
+'R106.Record.ratio_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Record.no_better_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Record.linP_record' depends on axioms: [propext, Classical.choice, Quot.sound]

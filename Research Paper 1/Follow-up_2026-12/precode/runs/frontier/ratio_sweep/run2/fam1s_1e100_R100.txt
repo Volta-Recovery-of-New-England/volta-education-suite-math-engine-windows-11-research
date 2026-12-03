@@ -1,0 +1,30 @@
+CAND	1+242=243	ratio=1.000000	1	p^e=3^5	N=2^1*11	b1,b2=11,4	A'=405	g'=11	solve_fast_ok=True
+CAND	1+57121=57122	ratio=1.000000	1	p^e=239^2	N=2^1*13	b1,b2=13,8	A'=478	g'=2197	solve_fast_ok=True
+CKPT	r1=2	triples=7858	cand=2	gt1=0	bad=0	max=1.000000
+CKPT	r1=3	triples=7863	cand=2	gt1=0	bad=0	max=1.000000
+GT1	1+64=65	ratio=1.076923	14/13	p^e=2^6	N=5^1*13	b1,b2=13,5	A'=192	g'=1	solve_fast_ok=True
+CKPT	r1=5	triples=7865	cand=3	gt1=1	bad=0	max=1.076923
+CKPT	r1=7	triples=7866	cand=3	gt1=1	bad=0	max=1.076923
+CKPT	r1=11	triples=7866	cand=3	gt1=1	bad=0	max=1.076923
+CKPT	r1=13	triples=7866	cand=3	gt1=1	bad=0	max=1.076923
+CKPT	r1=17	triples=7866	cand=3	gt1=1	bad=0	max=1.076923
+CKPT	r1=19	triples=7866	cand=3	gt1=1	bad=0	max=1.076923
+GT1	1+2047=2048	ratio=1.163352	819/704	p^e=2^11	N=23^1*89	b1,b2=89,23	A'=11264	g'=1	solve_fast_ok=True
+CKPT	r1=23	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=29	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=31	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=37	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=41	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=43	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=47	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=53	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=59	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=61	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=67	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=71	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=73	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=79	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=83	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=89	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+CKPT	r1=97	triples=7867	cand=4	gt1=2	bad=0	max=1.163352
+DONE	X=10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104	R=100	triples=7867	cand=4	gt1=2	bad=0	max_ratio=819/704

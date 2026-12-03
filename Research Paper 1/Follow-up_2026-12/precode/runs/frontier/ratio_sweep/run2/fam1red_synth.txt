@@ -1,0 +1,2 @@
+SYNTH 2000000 bad 0
+OK

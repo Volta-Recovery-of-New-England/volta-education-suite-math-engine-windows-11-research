@@ -1,0 +1,1 @@
+﻿fam2_1e8_{0,1,2}.txt/.err (launched 19:01) are empty: the processes were found gone at ~19:58 with no output and no error (cause unknown). Relaunched at ~20:00 as fam2_1e8_r_{0,1,2} with python -u (unbuffered). Mode writes TOP/GT1/DONE lines; no checkpoint.

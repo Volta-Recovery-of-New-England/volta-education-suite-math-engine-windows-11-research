@@ -1,0 +1,2 @@
+check X=100000000: brute 6010, targeted 6010, only-brute [], only-targeted []
+OK

@@ -1,0 +1,25 @@
+  ***   Warning: new maximum stack size = 4294967296 (4096.000 Mbytes).
+  *** readvec: Warning: increasing stack size to 16000000.
+  *** Mat: Warning: increasing stack size to 32000000.
+  *** Mat: Warning: increasing stack size to 64000000.
+  *** Mat: Warning: increasing stack size to 128000000.
+  *** Mat: Warning: increasing stack size to 256000000.
+  *** Mat: Warning: increasing stack size to 512000000.
+  *** Vec: Warning: increasing stack size to 1024000000.
+  *** Vec: Warning: increasing stack size to 2048000000.
+  *** Mat: Warning: increasing stack size to 4096000000.
+  *** Vec: Warning: increasing stack size to 4294967296.
+  ***   at top-level: runf("f1_all.gpv","out_f1_all.txt")
+  ***                 ^-----------------------------------
+  ***   in function runf: ...,a=t[1],b=t[2],c=t[3]);e=exact(a,b,c);cnt++;if
+  ***                                                 ^---------------------
+  ***   in function exact: ...n(K[,2]));B=max(Bm,Bl);V=enum2(K~*K,3*B^2);for
+  ***                                                  ^---------------------
+  ***   in function enum2: ...stput(L,[x1,x2]~))));Mat(Vec(L))
+  ***                                                  ^-------
+  *** Vec: the PARI stack overflows !
+  current stack size: 4294967296 (4096.000 Mbytes)
+  [hint] you can increase 'parisizemax' using default()
+
+(01:26) gp > 
+... skipping file 'r_f1_all.gp'

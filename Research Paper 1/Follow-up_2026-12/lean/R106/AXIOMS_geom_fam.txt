@@ -1,0 +1,8 @@
+'R106.GeomThree.theoremA'_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.GeomThree.equality_two_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.TheoremSFull.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Family2.hno_family2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Family2.theoremS_family2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Family2.theoremS_family2_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Family1.theoremS_family1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Family1.theoremS_family1b' depends on axioms: [propext, Classical.choice, Quot.sound]

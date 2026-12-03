@@ -1,0 +1,17 @@
+PLAN	B1-A: s <= 24, feasible (k,e) 318, k <= 27, e <= 19
+PLAN	B1-B (e>=3): k <= 66
+PLAN	B1-B (e=2): k <= 14, p <= 134
+PLAN	B2 (R_p<2): exponents <= 14
+PLAN	B2 (R_p>=2>R_s): exponents <= 25
+PLAN	B2 (R_s>=2): (e,f,pmax) rows 394, max p 112752
+PLAN	B3a: feasible (k,e,f) 7900, max member bound 3.225e+11
+PLAN	B3b(i): k <= 182, feasible (k,e,f) 1066
+PLAN	B3b(ii): (e,f,pmax) rows 1290, max p 1237656
+PLAN	jobs=3062	q*k cells=122728199	max qhi=6658042
+DONE	classb_triples=619487	solved=619487	unsolved=0	max_c=3551486460236977630139777	max_ratio=1	ratio>1=0	ge_819/704=[]	t_closed_form_mismatch=0	432s
+SELFTEST delta'=1/25 X=1000000000: class-(b) triples scanned 15715, with A''-bound >= 1+delta' 1, enumerated by reduction 619487, missed []
+PASS
+SELFTEST delta'=1/50 X=1000000000: class-(b) triples scanned 15715, with A''-bound >= 1+delta' 1, enumerated by reduction 0, missed [(2, 25, 27)]
+FAIL
+
+[exited with code 0]
