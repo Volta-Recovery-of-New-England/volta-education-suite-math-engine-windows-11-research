@@ -5,7 +5,7 @@ This repository holds one research paper and a later follow-up to it.
 | Folder | What it is | Status |
 |---|---|---|
 | `Research Paper 1/` | **V1.** The R10.6 paper: certified minimal norms `M` of Pasten derivations of abc triples, the theory note (Theorems A, A′, B, S; Corollary B′; Conjecture C), the Lean project (80 theorems), data and solvers. | Closed in its scope. Published on Zenodo. The V2 addition changes none of its existing files. |
-| `Follow-up_2026-12/` (inside `Research Paper 1/`) | **V2.** New results found on 2026-12-01/02: the sharp constant for coprime triples with ω = 3, its unique extremizer, and a gap theorem. Written proofs, a Lean project (702 declarations), exact computations, adversarial reviews. | Prepared as a separate, versioned addition. Not uploaded to Zenodo. |
+| `Follow-up_2026-12/` (inside `Research Paper 1/`) | **V2.** New results found on 2026-12-01/02: the sharp constant for coprime triples with ω = 3, its unique extremizer, and a gap theorem. Written proofs, a Lean project (702 declarations), exact computations, adversarial reviews. | A separate, versioned addition. Published on GitHub (this repository, 2026-12-02). Not yet deposited on Zenodo. |
 | `LICENSE` | Apache-2.0 for the whole repository. | |
 
 **The Zenodo deposit is the reference copy of V1.** The `Research Paper 1/` folder here was assembled

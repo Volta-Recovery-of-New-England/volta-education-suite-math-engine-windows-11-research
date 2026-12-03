@@ -1,6 +1,6 @@
 # Changelog
 
-## V2 (prepared locally 2026-12-02; not uploaded)
+## V2 (2026-12-02; published on GitHub, not yet deposited on Zenodo)
 
 Added the folder `Follow-up_2026-12/`. No V1 file changed.
 
