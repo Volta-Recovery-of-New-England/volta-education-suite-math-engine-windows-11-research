@@ -71,9 +71,11 @@ them disagree.
 
 ### 2.2 Claims withdrawn or corrected
 
-Found before V1 was published. These corrections came from the earlier adversarial review and are
-already in the V1 theory note and `Research Paper 1/LIMITATIONS.md` ("Corrected claims"), or in the
-V2 record of refuted approaches. They are repeated here because they reverse earlier drafts.
+Found before V1's text and data were finalised. These corrections came from the earlier adversarial
+review and are recorded in this repository's copy of the V1 theory note and
+`Research Paper 1/LIMITATIONS.md` ("Corrected claims"), or in the V2 record of refuted approaches
+(the last two items are dated before the V1 folder was added here). They are repeated because they
+reverse earlier drafts.
 
 - **Upper bounds for `M` already existed.** Pasten's Siegel-lemma bound (recalled by Łaniewski–Müller)
   predates Theorems A, A′, B. Those are lattice-geometric bounds of a different kind, not the first bounds.
@@ -88,7 +90,8 @@ V2 record of refuted approaches. They are repeated here because they reverse ear
   plausible originality, pending a literature search with library access.
 - **A circular lower-bound count** (`λ₁ = min(M, λ₁(Λ₀))`) was withdrawn. (`CONSOLIDATED_REPORT.md` §5)
 - **An old certificate checker** missed witnesses beyond slice `K + 1`. Its output is kept only as a
-  negative record, `cert_check_oldchecker_INVALID.tsv`, and must not be read as data. (`REFEREE_REPORT.md` m3)
+  negative record (`cert_check_oldchecker_INVALID.tsv`, kept in the working repository, not in this
+  bundle) and must not be read as data. (`REFEREE_REPORT.md` m3)
 
 Found during V2:
 
@@ -97,7 +100,8 @@ Found during V2:
   Docstrings in the V2 Lean file `Bridge.lean` ("the paper defines lin/w") and lemma names ending in
   `_pasten` can be read otherwise; they refer to the definitions only. The Lean files were left
   unchanged so the verified build stays unchanged. (`LEAN_STATUS.md`, "Attribution correction")
-- **The first ratio sweep** had a logging bug; it is superseded by `run2/`. Do not cite it.
+- **The first ratio sweep** had a logging bug; it is superseded by
+  `precode/runs/frontier/ratio_sweep/run2/`. The first run is not in this bundle; do not cite it.
   (`REFEREE_REPORT.md` m2)
 - **The criterion `‖v₀‖ ≥ 2L*` cannot settle class (b):** `2 + 25 = 27` has `‖v₀‖/L* = 5/3`. F5
   uses Theorem A″ instead. (`CONSOLIDATED_REPORT.md` §5)
@@ -131,4 +135,5 @@ Found during V2:
 - **Does the ratio tend to 1 as `c` grows?** (V1 §8 Q1, second part.) Not addressed.
 - **Literature.** Items for a human literature check are listed in `REFEREE_REPORT.md` S4.4.
 - **V1 data gaps** still stand: 11 certificates whose PARI/GP check exceeded 120 s, and the one
-  R10.6 table row (`33480783 + 445068860000000`) with no certificate.
+  R10.6 table row (`33480783 + 445068860000000`) with no certificate. The 5 four-hour timeout rows
+  listed in `COMPUTATIONS.md` §3 were not rechecked either.
