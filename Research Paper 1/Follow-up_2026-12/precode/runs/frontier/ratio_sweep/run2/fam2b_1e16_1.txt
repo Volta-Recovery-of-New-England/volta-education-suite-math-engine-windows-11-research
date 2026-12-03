@@ -1,0 +1,15 @@
+REC	1.000000	4+9=13	k=2	ex=1	M=2	L*=0.214286	v0=26	v0/L*=121.333333	case=i
+REC	1.000000	4+5=9	k=2	ex=1	M=2	L*=0.500000	v0=10	v0/L*=20.000000	case=i
+REC	1.000000	9+16=25	k=4	ex=2	M=2	L*=2.000000	v0=5	v0/L*=2.500000	case=i
+PP2	1.000000	4+121=125	k=2	ex=3	M=7	L*=1.923077	v0=33	v0/L*=17.160000	case=i
+CKPT	10000003	triples=811139	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	446s
+CKPT	20000003	triples=1476263	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	808s
+CKPT	30000003	triples=2101322	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	1149s
+CKPT	40000003	triples=2704353	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	1477s
+CKPT	50000003	triples=3291721	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	1798s
+CKPT	60000003	triples=3863095	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	2110s
+CKPT	70000003	triples=4423891	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	2415s
+CKPT	80000003	triples=4973251	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	2716s
+CKPT	90000003	triples=5510380	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	3011s
+CKPT	100000001	triples=6036090	gt1=0	case_ii=0	bad=0	min_v0/L*=2.500000	3305s
+DONE	X=10000000000000000	shard=1/4	triples=6036090	ratio_gt_1=0	case_ii=0	bad=0	min_v0/L*=2.500000	3305s

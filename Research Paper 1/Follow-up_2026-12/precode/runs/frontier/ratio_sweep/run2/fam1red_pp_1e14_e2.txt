@@ -1,0 +1,3 @@
+PAIRS 50548
+GT1	1+64=65	ratio=1.076923	p^e=2^6	b1,b2=13,5	A'=192	g'=1	K0=14	regime=False	F3.6bound=1.277778
+GT1	1+2047=2048	ratio=1.163352	p^e=2^11	b1,b2=89,23	A'=11264	g'=1	K0=118	regime=True	F3.6bound=1.181729

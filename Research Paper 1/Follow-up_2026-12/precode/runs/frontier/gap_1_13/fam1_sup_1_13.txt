@@ -1,0 +1,6 @@
+ODD	candidates (p,e)=28128	max p per e=[(2, 330067), (3, 397), (4, 47), (5, 17), (6, 7), (7, 5), (8, 3), (9, 3), (10, 3), (11, 3)]
+TWO	shape rows=946	N_max(other shapes)=620729	E0=20
+GT1	1+2047=2048	ratio=819/704=1.163352	solve_fast_ok=True
+GT1	1+64=65	ratio=14/13=1.076923	solve_fast_ok=True
+DONE	triples=2809	bad=0	max_ratio=819/704	attained_at=[(2047, 2048)]	ge_1+delta(delta=1/13)=[(64, 65), (2047, 2048)]
+EXIT 0

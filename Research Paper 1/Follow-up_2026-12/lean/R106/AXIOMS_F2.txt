@@ -1,0 +1,2 @@
+'R106.F2.ratio_one_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Bridge.F2_family2_pasten' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+compared=4373	mismatch(v0 vector, L*, t, c)=0	Abound>=819/704: 0

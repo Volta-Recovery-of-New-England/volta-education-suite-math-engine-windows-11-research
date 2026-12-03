@@ -1,0 +1,2 @@
+'R106.NonVacuity.theoremS_omega3_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.NonVacuity.witness_omega3'' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'R106.Top.c3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Top.c3_of_hyps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Top.c3_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Top.c3_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

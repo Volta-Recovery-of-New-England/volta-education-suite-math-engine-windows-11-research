@@ -1,0 +1,6 @@
+'R106.Exact.lower_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Exact.F2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Exact.F3_exact_1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Exact.F3_exact_1b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Exact.F1_exact_1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Exact.F1_exact_1b' depends on axioms: [propext, Classical.choice, Quot.sound]

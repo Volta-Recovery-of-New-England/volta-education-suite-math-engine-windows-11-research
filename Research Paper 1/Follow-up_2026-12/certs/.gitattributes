@@ -1,0 +1,2 @@
+# Keep certificate inputs/outputs byte-identical to the recorded SHA-256 values.
+* -text

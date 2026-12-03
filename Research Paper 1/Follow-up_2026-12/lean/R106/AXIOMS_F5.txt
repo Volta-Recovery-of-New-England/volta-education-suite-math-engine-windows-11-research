@@ -1,0 +1,4 @@
+'R106.F5Done.c3_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.F5Done.not_strict_2048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.F5Done.classBIneqIIS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.F5Done.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]

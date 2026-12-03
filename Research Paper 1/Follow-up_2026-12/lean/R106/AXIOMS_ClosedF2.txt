@@ -1,0 +1,6 @@
+'R106.ClosedF2.sharpS_of_A2data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.ClosedF2.sharp_family2_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.ClosedF2.sharp_family2_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.ClosedF2.classB_of_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.ClosedF2.sharp_2_25_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.ClosedF2.c3_eq_red' depends on axioms: [propext, Classical.choice, Quot.sound]
